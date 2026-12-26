@@ -1,0 +1,1 @@
+{"name":"shedwise","version":"0.1.0","type":"module","private":true,"engines":{"node":">=22"},"scripts":{"demo":"node cli.mjs","test":"sh tests/run.sh"},"devDependencies":{"axe-core":"4.11.0","playwright":"1.62.1"}}

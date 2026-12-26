@@ -1,0 +1,3 @@
+pillow==13.0.0
+pyweaving==0.0.7
+six==1.17.0
