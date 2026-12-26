@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; img-src 'self' data:; form-action 'none'">
+<title>Shedwise · Treadle planner</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./studio.mjs"></script>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg viewBox="0 0 36 36" aria-hidden="true"><path fill="#9ccac3" d="M3 0h7v36H3zM15 0h7v36h-7zM27 0h7v36h-7z"/><path stroke="#edb265" stroke-width="7" d="M0 6h36M0 18h36M0 30h36"/><path stroke="#9ccac3" stroke-width="7" d="M6.5 1v10m24-10v10m-12 2v10m-12 2v10m24-10v10"/></svg>Shedwise</div>
+<button id="lang">简体中文</button></div></header>
+<main class="wrap">
+<section class="intro">
+<div><small data-k="tag"></small><h1 data-k="title"></h1><p data-k="intro"></p></div>
+<div class="actions"><button id="sheet" disabled data-k="sheet"></button><button class="solid" id="save" disabled data-k="save"></button></div>
+</section>
+<div class="controls">
+<label><span data-k="pattern"></span><select id="preset"></select></label>
+<label><span data-k="left"></span><select id="left"></select></label>
+<label><span data-k="right"></span><select id="right"></select></label>
+<button id="upload" data-k="upload"></button>
+<input id="file" hidden type="file" accept=".wif" aria-labelledby="upload">
+</div>
+<details id="editor">
+<summary data-k="edit"></summary>
+<div class="editgrid">
+<div><label><span data-k="shafts"></span><select id="shaftCount"></select></label>
+<label><span data-k="thread"></span><textarea id="thread" rows="4" maxlength="10000" spellcheck="false"></textarea></label>
+<p data-k="hint"></p></div>
+<label><span data-k="lifts"></span><textarea id="lifts" rows="9" maxlength="30000" spellcheck="false"></textarea></label></div>
+<div class="actions"><button class="solid" id="apply" data-k="apply"></button><button id="reset" data-k="reset"></button></div>
+</details>
+<p id="error" role="alert"></p>
+<div id="status" role="status"></div>
+<div id="work" hidden>
+<div class="metrics">
+<div><span data-k="distinct"></span><strong id="unique"></strong></div>
+<div><span data-k="pedals"></span><strong id="used"></strong></div>
+<div><span data-k="paired"></span><strong id="pair"></strong></div>
+<div><span data-k="cords"></span><strong id="cord"></strong></div>
+</div>
+<div class="grid">
+<section class="cloth panel">
+<div class="panelhead"><h2 data-k="cloth"></h2><span id="size"></span></div>
+<div id="magnifier" hidden><button id="zoom"></button><label id="window"><span id="ends"></span><input id="shift" type="range" min="0" value="0"></label></div>
+<div class="fabric"><canvas id="fabric" role="img"></canvas></div>
+<div class="legend"><span data-k="warp"></span><span data-k="weft"></span><span data-k="wrong"></span></div>
+<p data-k="view"></p><p id="floats"></p><p id="unbound" role="status"></p>
+</section>
+<div>
+<section class="panel">
+<div class="panelhead"><h2 data-k="tie"></h2><button id="restore" data-k="restore"></button></div>
+<p data-k="test"></p>
+<div id="matrix"></div>
+<p id="audit" role="status"></p>
+<button id="find" hidden data-k="find"></button>
+</section>
+<section class="panel">
+<div class="panelhead"><h2 id="pick"></h2><div class="actions"><button id="prev">←</button><button id="next">→</button></div></div>
+<label for="step" class="sr" data-k="pick"></label><input type="range" min="1" value="1" id="step">
+<div class="feet"><div><span data-k="footL"></span><strong id="footL"></strong></div><div><span data-k="footR"></span><strong id="footR"></strong></div></div>
+<p id="up"></p>
+</section>
+</div>
+</div>
+</div>
+<details><summary data-k="method"></summary>
+<p data-k="rules"></p><p data-k="limits"></p><p data-k="format"></p>
+<a download href="./sampler.wif" data-k="sample"></a>
+</details>
+<footer data-k="safety"></footer>
+</main>
+</body></html>
