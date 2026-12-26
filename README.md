@@ -1,5 +1,7 @@
 # Shedwise
 
+[Open the weaving planner · 打开交互演示](https://loaff123.github.io/shedwise/)
+
 Harbour needs ten different sheds. On a six-treadle loom you can weave all 44 picks with three pedals on each side and just eight two-foot presses. Shedwise finds the tie-up and checks every crossing against the original lift plan.
 
 Designed for **independent rising-shed jack looms**. Each foot may press one pedal or rest. Do not transfer the tie-up directly to counterbalance or countermarch looms. Check actual sheds, available slack, floats and pedal reach before weaving. The examples have been verified digitally only.
